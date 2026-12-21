@@ -1,166 +1,165 @@
 {
  "Англия": {
-  "xi": 0.003,
+  "xi": 0.0045,
   "l2": 0.3,
-  "logloss": 1.0618507885554918,
-  "logloss_default": 1.0639570765555786,
-  "logloss_market": 1.0393194159549726,
+  "logloss": 1.0570734765335337,
+  "logloss_default": 1.059278448464567,
+  "logloss_market": 1.0358797718820372,
   "value": {
    "1X2": {
     "enabled": false,
     "weight": 0.7,
     "min_edge": 0.03,
-    "tune_roi": -0.17525083612040132,
-    "tune_bets": 598,
-    "valid_roi": 0.0019271623672230754,
-    "valid_bets": 659,
-    "valid_from": "2026-08-22"
+    "tune_roi": -0.06221666666666668,
+    "tune_bets": 600,
+    "valid_roi": 0.024684431977559613,
+    "valid_bets": 713,
+    "valid_from": "2026-08-29"
    },
    "OU": {
-    "enabled": false,
-    "weight": 0.5,
-    "min_edge": 0.12,
-    "tune_roi": 0.04687499999999998,
-    "tune_bets": 32,
-    "valid_roi": -0.14591836734693875,
-    "valid_bets": 49,
-    "valid_from": "2026-08-22"
+    "enabled": true,
+    "weight": 0.2,
+    "min_edge": 0.03,
+    "tune_roi": 0.06270833333333334,
+    "tune_bets": 48,
+    "valid_roi": 0.04740740740740743,
+    "valid_bets": 54,
+    "valid_from": "2026-08-29"
    }
   },
   "boost": {
    "enabled": false,
-   "n_train": 1957,
-   "n_valid": 1083,
-   "logloss_dc": 1.0630347713444817,
-   "logloss_boost": 1.0623068040584251,
-   "ou_logloss_dc": 0.6992141749625496,
-   "ou_logloss_boost": 0.6941742305679052,
+   "n_train": 1954,
+   "n_valid": 1053,
+   "logloss_dc": 1.0586185652868252,
+   "logloss_boost": 1.0579424504806545,
+   "ou_logloss_dc": 0.6998935993096363,
+   "ou_logloss_boost": 0.6957695667054447,
    "trees": 50,
    "min_leaf": 150,
-   "xg_share": 0.18651315789473685,
+   "xg_share": 0.18789491187229798,
    "reason": "не подобрява Dixon–Coles"
   }
  },
  "Испания": {
   "xi": 0.0019,
   "l2": 1.0,
-  "logloss": 0.9999023549298915,
-  "logloss_default": 0.9999023549298915,
-  "logloss_market": 0.9795082502128121,
+  "logloss": 0.9990445382648594,
+  "logloss_default": 0.9990445382648594,
+  "logloss_market": 0.9794306117176579,
   "value": {
    "1X2": {
     "enabled": false,
-    "weight": 0.2,
-    "min_edge": 0.08,
-    "tune_roi": 0.21473684210526317,
-    "tune_bets": 38,
-    "valid_roi": -0.42666666666666664,
-    "valid_bets": 45,
-    "valid_from": "2026-05-31"
+    "weight": 0.35,
+    "min_edge": 0.05,
+    "tune_roi": 0.07883211678832115,
+    "tune_bets": 137,
+    "valid_roi": -0.21053571428571427,
+    "valid_bets": 112,
+    "valid_from": "2026-08-22"
    },
    "OU": {
     "enabled": false,
     "weight": 0.35,
     "min_edge": 0.03,
-    "tune_roi": 0.13547619047619047,
-    "tune_bets": 42,
-    "valid_roi": -0.11298507462686565,
+    "tune_roi": 0.16086956521739132,
+    "tune_bets": 46,
+    "valid_roi": -0.11537313432835819,
     "valid_bets": 67,
-    "valid_from": "2026-05-31"
+    "valid_from": "2026-08-22"
    }
   },
   "boost": {
    "enabled": false,
-   "n_train": 861,
-   "n_valid": 468,
-   "logloss_dc": 0.9925481378801793,
-   "logloss_boost": 0.9967338400105964,
-   "ou_logloss_dc": 0.6801558663964651,
-   "ou_logloss_boost": 0.6765646270521459,
-   "trees": 50,
-   "min_leaf": 150,
-   "xg_share": 0.4431903686982694,
+   "n_train": 862,
+   "n_valid": 465,
+   "logloss_dc": 1.0001664858073243,
+   "logloss_boost": 1.0020865669086652,
+   "ou_logloss_dc": 0.6750346381209823,
+   "ou_logloss_boost": 0.673172125247639,
+   "trees": 20,
+   "min_leaf": 200,
+   "xg_share": 0.4423511680482291,
    "reason": "не подобрява Dixon–Coles"
   }
  },
  "Италия": {
   "xi": 0.003,
   "l2": 1.0,
-  "logloss": 1.0155268721910191,
-  "logloss_default": 1.016194778938655,
-  "logloss_market": 0.9884357965887818,
+  "logloss": 1.0159496770137117,
+  "logloss_default": 1.0172321958455293,
+  "logloss_market": 0.9950331083169034,
   "value": {
    "1X2": {
-    "enabled": false,
+    "enabled": true,
     "weight": 0.2,
-    "min_edge": 0.03,
-    "tune_roi": -0.06108695652173914,
-    "tune_bets": 92,
-    "valid_roi": -0.005412844036697214,
-    "valid_bets": 109,
-    "valid_from": "2026-08-22"
+    "min_edge": 0.08,
+    "tune_roi": 0.15806451612903225,
+    "tune_bets": 31,
+    "valid_roi": 0.049523809523809526,
+    "valid_bets": 42,
+    "valid_from": "2026-08-29"
    },
    "OU": {
     "enabled": false,
     "weight": 0.7,
     "min_edge": 0.05,
-    "tune_roi": 0.08364705882352942,
-    "tune_bets": 85,
-    "valid_roi": -0.12925925925925927,
-    "valid_bets": 135,
-    "valid_from": "2026-08-22"
+    "tune_roi": 0.0897674418604651,
+    "tune_bets": 86,
+    "valid_roi": -0.12036231884057971,
+    "valid_bets": 138,
+    "valid_from": "2026-08-29"
    }
   },
   "boost": {
-   "enabled": false,
-   "n_train": 751,
-   "n_valid": 419,
-   "logloss_dc": 1.0239116051634627,
-   "logloss_boost": 1.022281539943726,
-   "ou_logloss_dc": 0.690936735290715,
-   "ou_logloss_boost": 0.6918271367346038,
-   "trees": 20,
-   "min_leaf": 200,
-   "xg_share": 0.48547008547008547,
-   "reason": "не подобрява Dixon–Coles"
+   "enabled": true,
+   "n_train": 767,
+   "n_valid": 417,
+   "logloss_dc": 1.0299175042420479,
+   "logloss_boost": 1.0250612168444337,
+   "ou_logloss_dc": 0.6924000642994594,
+   "ou_logloss_boost": 0.6910598945260835,
+   "trees": 100,
+   "min_leaf": 100,
+   "xg_share": 0.4831081081081081
   }
  },
  "Германия": {
   "xi": 0.001,
   "l2": 1.0,
-  "logloss": 1.0114865408916331,
-  "logloss_default": 1.011618571216179,
-  "logloss_market": 1.005973183457203,
+  "logloss": 1.0203108856815852,
+  "logloss_default": 1.020364195053399,
+  "logloss_market": 1.0132134581268115,
   "value": {
    "1X2": {
-    "enabled": false,
+    "enabled": true,
     "weight": 0.5,
-    "min_edge": 0.03,
-    "tune_roi": 0.043931034482758605,
-    "tune_bets": 145,
-    "valid_roi": -0.015407407407407401,
-    "valid_bets": 135,
-    "valid_from": "2026-05-17"
+    "min_edge": 0.12,
+    "tune_roi": 0.07136363636363639,
+    "tune_bets": 44,
+    "valid_roi": 0.3334146341463415,
+    "valid_bets": 41,
+    "valid_from": "2026-08-16"
    },
    "OU": {
     "enabled": false,
     "weight": 0.7,
     "min_edge": 0.05,
-    "tune_roi": 0.00797752808988764,
-    "tune_bets": 89,
-    "valid_roi": -0.02960629921259845,
-    "valid_bets": 127,
-    "valid_from": "2026-05-17"
+    "tune_roi": -0.01890109890109891,
+    "tune_bets": 91,
+    "valid_roi": -0.05862903225806453,
+    "valid_bets": 124,
+    "valid_from": "2026-08-16"
    }
   },
   "boost": {
    "enabled": true,
    "n_train": 606,
    "n_valid": 330,
-   "logloss_dc": 1.020755304895689,
-   "logloss_boost": 1.0174233844195486,
-   "ou_logloss_dc": 0.6690082120348283,
-   "ou_logloss_boost": 0.6677673936796736,
+   "logloss_dc": 1.0234431030186166,
+   "logloss_boost": 1.0201723305225618,
+   "ou_logloss_dc": 0.6667369497053507,
+   "ou_logloss_boost": 0.6658151608853864,
    "trees": 20,
    "min_leaf": 200,
    "xg_share": 0.47649572649572647
@@ -169,46 +168,45 @@
  "Франция": {
   "xi": 0.003,
   "l2": 1.0,
-  "logloss": 1.0349884873825679,
-  "logloss_default": 1.035520427024514,
-  "logloss_market": 1.016005909172872,
+  "logloss": 1.03407147246262,
+  "logloss_default": 1.0346416571211665,
+  "logloss_market": 1.0190834669387943,
   "value": {
    "1X2": {
     "enabled": false,
     "weight": 0.7,
     "min_edge": 0.05,
-    "tune_roi": -0.1710429447852761,
-    "tune_bets": 163,
-    "valid_roi": -0.03022471910112358,
-    "valid_bets": 178,
-    "valid_from": "2026-08-14"
+    "tune_roi": -0.2164150943396226,
+    "tune_bets": 159,
+    "valid_roi": 0.03801075268817203,
+    "valid_bets": 186,
+    "valid_from": "2026-08-22"
    },
    "OU": {
-    "enabled": true,
+    "enabled": false,
     "weight": 0.7,
     "min_edge": 0.05,
-    "tune_roi": 0.008297872340425515,
-    "tune_bets": 94,
-    "valid_roi": 0.004639175257731952,
-    "valid_bets": 97,
-    "valid_from": "2026-08-14"
+    "tune_roi": -0.0007368421052631655,
+    "tune_bets": 95,
+    "valid_roi": 0.07136842105263157,
+    "valid_bets": 95,
+    "valid_from": "2026-08-22"
    }
   },
   "boost": {
-   "enabled": false,
-   "n_train": 608,
+   "enabled": true,
+   "n_train": 607,
    "n_valid": 328,
-   "logloss_dc": 1.0285554657235125,
-   "logloss_boost": 1.0276716302298443,
-   "ou_logloss_dc": 0.680153891469531,
-   "ou_logloss_boost": 0.6817615536989953,
+   "logloss_dc": 1.0362331266508162,
+   "logloss_boost": 1.0340445481951075,
+   "ou_logloss_dc": 0.6795021212352578,
+   "ou_logloss_boost": 0.679581386572887,
    "trees": 20,
    "min_leaf": 200,
-   "xg_share": 0.48717948717948717,
-   "reason": "не подобрява Dixon–Coles"
+   "xg_share": 0.48663101604278075
   }
  },
- "_generated": "2026-12-14",
+ "_generated": "2026-12-21",
  "Шампионска лига": {
   "boost": {
    "enabled": false,
@@ -221,10 +219,10 @@
    "enabled": true,
    "n_train": 1105,
    "n_valid": 623,
-   "logloss_dc": 0.8614161461998416,
-   "logloss_boost": 0.853463735004637,
-   "ou_logloss_dc": 0.6695477627181512,
-   "ou_logloss_boost": 0.663434959084713,
+   "logloss_dc": 0.8617921626194407,
+   "logloss_boost": 0.8537666049204852,
+   "ou_logloss_dc": 0.6703231536672042,
+   "ou_logloss_boost": 0.6641611073528431,
    "trees": 50,
    "min_leaf": 150,
    "xg_share": 0.0
